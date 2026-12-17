@@ -1,0 +1,34 @@
+Algo-Quant-Backtester/
+│── src/
+│   ├── backtester.py
+│   ├── data_loader.py
+│   ├── indicators.py
+│   ├── plotting.py
+│   ├── metrics.py
+│   ├── utils.py
+│   ├── strategies/
+│       ├── sma_strategy.py
+│       ├── rsi_strategy.py
+│       ├── macd_strategy.py
+│       ├── ml_strategy.py     # (ML-based trading)
+│
+│── tests/
+│   ├── test_backtester.py
+│   ├── test_indicators.py
+│   ├── test_metrics.py
+│
+│── notebooks/
+│   ├── Demo_Backtest.ipynb
+│
+│── configs/
+│   ├── example_config.yaml
+│
+│── data/
+│   ├── sample_data.csv
+│
+│── requirements.txt
+│── Dockerfile
+│── README.md
+│── LICENSE
+│── .gitignore
+│── .env.example
